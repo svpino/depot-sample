@@ -1,4 +1,5 @@
 # Some comment
+# A new line of comment
 
 from calculator import Calculator
 
