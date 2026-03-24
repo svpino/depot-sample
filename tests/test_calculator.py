@@ -51,3 +51,14 @@ class TestDivide:
     def test_divide_by_zero(self, calc):
         with pytest.raises(ValueError, match="Cannot divide by zero"):
             calc.divide(10, 0)
+
+
+class TestPower:
+    def test_positive_exponent(self, calc):
+        assert calc.power(2, 3) == 8
+
+    def test_zero_exponent(self, calc):
+        assert calc.power(5, 0) == 1
+
+    def test_negative_exponent(self, calc):
+        assert calc.power(2, -1) == 0.5
